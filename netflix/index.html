@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Netflix</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME / LOGIN PAGE -->
+<div id="login-page" class="page">
+  <h1 class="logo">FILM-FLASH</h1>
+  <input type="email" id="email" placeholder="Enter email">
+  <button onclick="login()">Login</button>
+  <p id="login-error"></p>
+</div>
+
+<!-- LANGUAGE PAGE -->
+<div id="language-page" class="page" style="display:none;">
+  <button class="home-btn" onclick="goHome()">🏠 Home</button>
+  <h2>Select Language</h2>
+  <button onclick="selectLanguage('telugu')">Telugu</button>
+  <button onclick="selectLanguage('tamil')">Tamil</button>
+  <button onclick="selectLanguage('hindi')">Hindi</button>
+  <button onclick="selectLanguage('english')">English</button>
+  <button onclick="selectLanguage('kannada')">Kannada</button>
+</div>
+
+<!-- MOVIES PAGE -->
+<div id="movies-page" class="page" style="display:none;">
+  <button class="home-btn" onclick="goHome()">🏠 Home</button>
+  <h2 id="movie-heading"></h2>
+  <input type="text" id="search" placeholder="Search movies..." onkeyup="searchMovies()">
+  <div id="movie-list"></div>
+</div>
+
+<!-- DETAILS PAGE -->
+<div id="movie-detail-page" class="page" style="display:none;">
+  <button class="home-btn" onclick="goHome()">🏠 Home</button>
+
+  <h2 id="movie-title"></h2>
+  <p id="movie-info"></p>
+  <p id="movie-about"></p>
+
+  <a id="trailer-link" target="_blank">
+    <button class="play-btn">▶ Play Trailer</button>
+  </a>
+
+  <br><br>
+  <button onclick="backToMovies()">⬅ Back to Movies</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
